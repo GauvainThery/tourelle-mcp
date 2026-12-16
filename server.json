@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.tourellepublique/tourelle-mcp",
+  "description": "Remote MCP server for Tourelle: search and triage French public procurement tenders (BOAMP, TED, 97 public portals) with AI matching and Kanban actions.",
+  "websiteUrl": "https://tourellepublique.fr/mcp",
+  "repository": {
+    "url": "https://github.com/GauvainThery/tourelle-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tourellepublique.fr/mcp"
+    }
+  ]
+}
